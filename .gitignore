@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Downloaded videos and temporary media files
+*.mp4
+*.mkv
+*.webm
+*.part
+*.ytdl
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp

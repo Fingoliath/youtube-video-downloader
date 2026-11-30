@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=YouTube High-Res Downloader
+Comment=Download 1440p YouTube Videos
+Exec=bash -c 'cd "$(dirname "%k")" && source venv/bin/activate && python video_downloader.py'
+Icon=video-display
+Terminal=false
+Type=Application
+Categories=Utility;Video;
